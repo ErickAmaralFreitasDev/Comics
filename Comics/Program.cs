@@ -20,11 +20,14 @@ namespace JimmyLinq
 
         public static IEnumerable<IGrouping<PriceRange, Comic>> GroupComicsByPrice(IEnumerable<Comic> comics, IReadOnlyDictionary<int, decimal> prices)
         {
-            IEnumerable<IGrouping<PriceRange, Comic>> grouped =
-                from comic in comics
-                orderby prices[comic.Issue] ascending
-                group comic by CalculatePriceRange(comic, prices) into priceGroup
-                select priceGroup;
+            //IEnumerable<IGrouping<PriceRange, Comic>> grouped =
+            //    from comic in comics
+            //    orderby prices[comic.Issue] ascending
+            //    group comic by CalculatePriceRange(comic, prices) into priceGroup
+            //    select priceGroup;
+            //return grouped;
+
+            var grouped = comics.OrderBy(comic => prices[comic.Issue]).GroupBy(comic => CalculatePriceRange(comic, prices));
             return grouped;
         }
 
@@ -36,6 +39,8 @@ namespace JimmyLinq
                 join review in reviews on comic.Issue equals review.Issue
                 select $"{review.Critic} rated #{comic.Issue} '{comic.Name}' with score {review.Score}";
             return join;
+
+
         }
 
 

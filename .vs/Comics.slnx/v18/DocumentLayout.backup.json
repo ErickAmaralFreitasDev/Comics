@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\erikw\\Documents\\Testes\\Comics\\",
+  "WorkspaceRootPath": "C:\\Users\\joaor\\Documents\\Testes\\Comics\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F0E96539-D9A5-33DB-8B0E-315C33A5CC8B}|Comics\\Comics.csproj|c:\\users\\erikw\\documents\\testes\\comics\\comics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F0E96539-D9A5-33DB-8B0E-315C33A5CC8B}|Comics\\Comics.csproj|c:\\users\\joaor\\documents\\testes\\comics\\comics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F0E96539-D9A5-33DB-8B0E-315C33A5CC8B}|Comics\\Comics.csproj|solutionrelative:comics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E96539-D9A5-33DB-8B0E-315C33A5CC8B}|Comics\\Comics.csproj|c:\\users\\joaor\\documents\\testes\\comics\\comics\\comics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E96539-D9A5-33DB-8B0E-315C33A5CC8B}|Comics\\Comics.csproj|solutionrelative:comics\\comics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,20 +18,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\erikw\\Documents\\Testes\\Comics\\Comics\\Program.cs",
-              "RelativeDocumentMoniker": "Comics\\Program.cs",
-              "ToolTip": "C:\\Users\\erikw\\Documents\\Testes\\Comics\\Comics\\Program.cs",
-              "RelativeToolTip": "Comics\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Comics.cs",
+              "DocumentMoniker": "C:\\Users\\joaor\\Documents\\Testes\\Comics\\Comics\\Comics.cs",
+              "RelativeDocumentMoniker": "Comics\\Comics.cs",
+              "ToolTip": "C:\\Users\\joaor\\Documents\\Testes\\Comics\\Comics\\Comics.cs",
+              "RelativeToolTip": "Comics\\Comics.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwCEAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-16T17:32:24.356Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T17:15:16.029Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Bookmark",
@@ -36,6 +66,20 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaor\\Documents\\Testes\\Comics\\Comics\\Program.cs",
+              "RelativeDocumentMoniker": "Comics\\Program.cs",
+              "ToolTip": "C:\\Users\\joaor\\Documents\\Testes\\Comics\\Comics\\Program.cs",
+              "RelativeToolTip": "Comics\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T17:32:24.356Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
