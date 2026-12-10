@@ -33,14 +33,20 @@ namespace JimmyLinq
 
         public static IEnumerable<string> GetReviews(IEnumerable<Comic> comics, IEnumerable<Review> reviews)
         {
-            var join =
-                from comic in comics
-                orderby comic.Issue 
-                join review in reviews on comic.Issue equals review.Issue
-                select $"{review.Critic} rated #{comic.Issue} '{comic.Name}' with score {review.Score}";
+            //var join =
+            //    from comic in comics
+            //    orderby comic.Issue 
+            //    join review in reviews on comic.Issue equals review.Issue
+            //    select $"{review.Critic} rated #{comic.Issue} '{comic.Name}' with score {review.Score}";
+            //return join;
+
+            var join = comics.Join(
+                reviews,
+                comic => comic.Issue,
+                review => review.Issue,
+                (comic, review) => $"{review.Critic} rated #{comic.Issue} '{comic.Name}' with score {review.Score}")
+                .OrderBy(review => review);
             return join;
-
-
         }
 
 

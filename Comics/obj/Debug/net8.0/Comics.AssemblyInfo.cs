@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Comics")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56e19a3103a9580b4050785984988ea111c71ada")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25c194a69dd10419e3f560bbef4ef0fa993ea100")]
 [assembly: System.Reflection.AssemblyProductAttribute("Comics")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Comics")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
